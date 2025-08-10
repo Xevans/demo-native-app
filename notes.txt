@@ -1,0 +1,7 @@
+8/9/25
+Initial keystore setup errors.
+eas build --platform android --profile development >> was not working so I used the line below to set up a keystore.
+eas credentials -p android >> if erroring when generating a keystore, run this line.
+
+Need to configure dev container network so my phone can connect to the local dev environment.
+Left off here https://docs.expo.dev/get-started/start-developing/ 
